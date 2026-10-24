@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Verifactu en PrestaShop: fechas, módulos y qué pasa con el REBU</title>
+<meta name="description" content="Qué exige Verifactu a una tienda PrestaShop, cuándo es obligatorio según el BOE y qué ha anunciado Hacienda, los módulos que hay con su precio, y qué preguntar si vendes de segunda mano con el REBU.">
+<link rel="canonical" href="https://lanabes.github.io/rebu-prestashop/verifactu-prestashop/">
+<meta name="theme-color" content="#F5F0E6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1512" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="REBU · IVA sobre el margen">
+<meta property="og:title" content="Verifactu en PrestaShop: fechas, módulos y qué pasa con el REBU">
+<meta property="og:description" content="Fechas con su fuente, los módulos de Verifactu para PrestaShop comparados y lo que hay que preguntar si vendes de segunda mano.">
+<meta property="og:url" content="https://lanabes.github.io/rebu-prestashop/verifactu-prestashop/">
+<meta property="og:image" content="https://lanabes.github.io/rebu-prestashop/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Verifactu en PrestaShop: fechas, módulos y qué pasa con el REBU",
+      "inLanguage": "es",
+      "url": "https://lanabes.github.io/rebu-prestashop/verifactu-prestashop/",
+      "datePublished": "2026-10-24",
+      "dateModified": "2026-10-24",
+      "author": { "@type": "Organization", "name": "lanabes" },
+      "about": ["VERI*FACTU", "PrestaShop", "Régimen especial de bienes usados"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "¿Cuándo es obligatorio Verifactu?", "acceptedAnswer": { "@type": "Answer", "text": "Según el BOE (Real Decreto 1007/2023, disposición final cuarta, en la redacción del Real Decreto-ley 15/2025), quien presenta el Impuesto sobre Sociedades tiene que tener adaptado su programa de facturación antes del 1 de enero de 2027, y el resto, autónomos incluidos, antes del 1 de julio de 2027." } },
+        { "@type": "Question", "name": "¿Se ha aplazado Verifactu a 2028?", "acceptedAnswer": { "@type": "Answer", "text": "El Ministerio de Hacienda anunció el 5 de octubre de 2026 que prevé aplazarlo hasta octubre de 2028, para que coincida con la factura electrónica obligatoria de quienes facturan hasta 8 millones de euros al año. A 24 de octubre de 2026 no está publicado en el BOE: hasta entonces valen las fechas de 2027." } },
+        { "@type": "Question", "name": "¿Verifactu afecta a una tienda online hecha con PrestaShop?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, si la tienda expide facturas con su programa. El reglamento se aplica a los programas con los que se hacen facturas completas o simplificadas, a empresas o a consumidores, y PrestaShop genera facturas de los pedidos." } },
+        { "@type": "Question", "name": "¿PrestaShop trae Verifactu de serie?", "acceptedAnswer": { "@type": "Answer", "text": "No. Hace falta un módulo que añada el registro de cada factura, el código QR y, en la modalidad VERI*FACTU, el envío a la Agencia Tributaria, o bien facturar con un programa aparte que ya lo cumpla." } },
+        { "@type": "Question", "name": "¿Qué clave lleva una venta del REBU en Verifactu?", "acceptedAnswer": { "@type": "Answer", "text": "La clave de régimen 03: «Operaciones a las que se aplique el régimen especial de bienes usados, objetos de arte, antigüedades y objetos de colección» (lista L8A del diseño de registro de la Agencia Tributaria). Una venta del REBU no es una venta exenta ni una venta al 0 % del régimen general." } },
+        { "@type": "Question", "name": "¿Qué multa hay por usar un programa de facturación que no cumple?", "acceptedAnswer": { "@type": "Answer", "text": "La Ley General Tributaria (artículo 201 bis) sanciona con 50.000 euros por cada ejercicio la tenencia de programas de facturación que no se ajusten a los requisitos, y con 150.000 euros a quien los fabrica o vende." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="REBU, IVA sobre el margen: inicio">
+      <svg viewBox="0 0 1000 1000" aria-hidden="true"><rect width="1000" height="1000" rx="220" fill="#1F4436"/><path d="M439 175h122q14 0 22 11.5l155.5 222.1Q750 425 750 445v335q0 45-45 45H295q-45 0-45-45V445q0-20 11.5-36.4L417 186.5q8-11.5 22-11.5Z" fill="#F2EBDC"/><circle cx="500" cy="237.5" r="37.5" fill="#1F4436"/><rect x="350" y="500" width="300" height="75" rx="37.5" fill="#1F4436"/><rect x="350" y="650" width="175" height="75" rx="37.5" fill="#1F4436"/></svg>
+      REBU <span>IVA sobre el margen</span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../factura-rebu/">Factura</a>
+      <a href="../#guia" class="hide-sm">PrestaShop</a>
+      <a href="../calculadora/">Calculadora</a>
+      <a href="../fr/" class="lang" hreflang="fr" lang="fr" aria-label="Version française">FR</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+  <section class="calc-head">
+    <div class="wrap">
+      <h1>Verifactu en PrestaShop: fechas, módulos y qué pasa con el REBU</h1>
+      <p class="lead">Verifactu obliga a que el programa con el que haces las facturas las registre sin que se puedan tocar y les ponga un código QR. Tu PrestaShop hace facturas, así que te afecta. Aquí tienes las fechas con su fuente, los módulos que hay y lo que casi nadie mira si vendes de segunda mano: cómo van las ventas del REBU.</p>
+      <p class="answer"><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#info"/></svg><span><strong>En una frase:</strong> hoy la ley dice <strong>1 de enero de 2027</strong> para las sociedades y <strong>1 de julio de 2027</strong> para los autónomos. Hacienda ha anunciado que quiere retrasarlo a octubre de 2028, pero a 24 de octubre de 2026 no está en el BOE.</span></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <article class="prose">
+        <h2 id="fechas">Cuándo es obligatorio</h2>
+        <dl class="quarter" aria-label="Fechas de Verifactu">
+          <div><dt>Lo que dice hoy el BOE · sociedades</dt><dd><span>Antes del <strong>1 ene 2027</strong></span><span>Quien presenta el Impuesto sobre Sociedades</span></dd></div>
+          <div><dt>Lo que dice hoy el BOE · el resto</dt><dd><span>Antes del <strong>1 jul 2027</strong></span><span>Autónomos y demás obligados</span></dd></div>
+        </dl>
+        <p>Son los plazos de la disposición final cuarta del Real Decreto 1007/2023, en la redacción que le dio el Real Decreto-ley 15/2025, y los que repite la Agencia Tributaria en su nota informativa. Hasta esas fechas es un periodo de pruebas.</p>
+        <div class="note" role="note">
+          <svg class="i" aria-hidden="true"><use href="../assets/icons.svg#info"/></svg>
+          <div><p><strong>El aplazamiento a 2028, todavía sin aprobar.</strong> El 5 de octubre de 2026 el Ministerio de Hacienda anunció que prevé retrasar estas obligaciones hasta octubre de 2028, para que coincidan con la factura electrónica obligatoria de quienes facturan hasta 8 millones de euros al año. Es una previsión: mientras no salga en el BOE, valen las fechas de arriba. Actualizaremos esta página cuando se publique.</p></div>
+        </div>
+
+        <h2 id="que-es">Qué es Verifactu, en corto</h2>
+        <p>Es el nombre con el que se conoce el Reglamento de los sistemas informáticos de facturación (Real Decreto 1007/2023). No cambia qué facturas tienes que hacer ni qué tienen que llevar; cambia <strong>cómo tiene que funcionar el programa</strong> que las hace:</p>
+        <ul>
+          <li>Cada factura genera un <strong>registro</strong> encadenado con el anterior, de forma que no se pueda borrar ni alterar sin que se note.</li>
+          <li>La factura lleva un <strong>código QR</strong> con el que quien la recibe puede comprobarla en la Agencia Tributaria.</li>
+          <li>Hay dos modalidades. En la modalidad <strong>VERI*FACTU</strong>, el programa envía a la Agencia Tributaria un resumen de cada factura en el momento de hacerla. En la otra, los registros se quedan en tu sistema, con requisitos añadidos como la firma electrónica de cada registro.</li>
+        </ul>
+        <p>Se aplica a las facturas <strong>completas y simplificadas</strong>, tanto a empresas como a consumidores. Una tienda online que factura sus pedidos está dentro.</p>
+        <p>Tener un programa de facturación que no cumple sale caro: la Ley General Tributaria (artículo 201 bis) lo sanciona con <strong>50.000 € por cada ejercicio</strong>.</p>
+
+        <h2 id="tienda">Qué cambia en tu PrestaShop</h2>
+        <p>PrestaShop genera la factura cuando el pedido pasa a un estado concreto, pero <strong>no trae Verifactu de serie</strong>: no hace el registro encadenado, ni el QR, ni el envío. Tienes tres caminos:</p>
+        <ol>
+          <li><strong>Un módulo que trabaja sobre la factura de PrestaShop</strong> y le añade el registro, el QR y el envío.</li>
+          <li><strong>Un módulo que conecta con un servicio externo</strong> que emite la factura y la presenta por ti.</li>
+          <li><strong>Facturar fuera de PrestaShop</strong>, con un programa de facturación que ya cumpla, y desactivar las facturas de la tienda.</li>
+        </ol>
+        <p>Sea cual sea, pide la <strong>declaración responsable</strong> del fabricante: es el documento con el que el productor del programa declara que cumple el reglamento.</p>
+
+        <h2 id="modulos">Los módulos de Verifactu para PrestaShop</h2>
+        <p>Los que aparecen al buscar «verifactu» en PrestaShop Addons, la tienda oficial de módulos, el 24 de octubre de 2026. Los datos son los de cada ficha; no hemos probado ninguno.</p>
+        <div class="table-wrap">
+          <table class="data compare">
+            <caption class="sr-only">Módulos de Verifactu en PrestaShop Addons, a 24 de octubre de 2026</caption>
+            <thead><tr><th scope="col">Módulo</th><th scope="col">Precio (sin IVA)</th><th scope="col">PrestaShop</th><th scope="col">Cómo funciona, según su ficha</th></tr></thead>
+            <tbody>
+              <tr><td class="prod"><a href="https://addons.prestashop.com/es/facturacion-y-contabilidad/99010-verifactu-by-finseed-compliant-invoices-and-nif-capture.html" rel="noopener">Factura electrónica y Verifactu</a><br><small>PrestaShop Partners (Finseed)</small></td><td class="prod">Módulo gratis; el servicio de Finseed tiene sus propias condiciones</td><td>1.7.8 a 9.2</td><td class="prod">Finseed emite la factura con los importes de tu tienda y la envía a la Agencia Tributaria. Dice que no necesitas certificado digital propio.</td></tr>
+              <tr><td class="prod"><a href="https://addons.prestashop.com/es/facturacion-contabilidad-modulos-prestashop/98285-verifactu-pro-facturacion-electronica-qr-verifactu-y-aeat.html" rel="noopener">Verifactu Pro</a><br><small>Idnovate</small></td><td class="prod">167,99 €; desde el 2.º año, 4 €/mes de asistencia</td><td>1.7.0 a 9.2</td><td class="prod">Trabaja sobre la factura de PrestaShop: huella encadenada, QR y envío con tu certificado. Tiene un modo «solo huella + QR».</td></tr>
+              <tr><td class="prod"><a href="https://addons.prestashop.com/es/facturacion-y-contabilidad/96236-stk-verifactu.html" rel="noopener">STK Verifactu</a><br><small>Community developer</small></td><td class="prod">699,99 €; desde el 2.º año, 16,67 €/mes de asistencia</td><td>1.7.3 a 9.2</td><td class="prod">Envía facturas y abonos a la Agencia Tributaria y añade el QR. Dice que incluye declaración responsable.</td></tr>
+              <tr><td class="prod"><a href="https://addons.prestashop.com/es/facturacion-y-contabilidad/96565-verifactu-para-prestashop.html" rel="noopener">VERIFACTU para PrestaShop</a><br><small>Community developer</small></td><td class="prod">65 €/mes, 7 días de prueba</td><td>1.7.0 a 8.2</td><td class="prod">Envía facturas y abonos y añade el QR, con un servicio de terceros. Su ficha dice que se ofrece sin declaración responsable porque no es un sistema de facturación sino una extensión.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted">Precios y versiones copiados de cada ficha el 24/10/2026; pueden cambiar. Ordenados por lo que cuestan el primer año, no por calidad. No cobramos por aparecer ni por recomendar ninguno.</p>
+
+        <h2 id="rebu">Si vendes de segunda mano: el REBU en Verifactu</h2>
+        <p>Cada registro de Verifactu lleva una <strong>clave de régimen</strong>. Las ventas del régimen especial de bienes usados tienen la suya, la <strong>03</strong>: «Operaciones a las que se aplique el régimen especial de bienes usados, objetos de arte, antigüedades y objetos de colección» (lista L8A del diseño de registro de la Agencia Tributaria). Una venta del REBU no es una venta exenta ni una venta normal al 0&nbsp;%.</p>
+        <p><strong>Ninguna de las cuatro fichas menciona el REBU ni los bienes usados</strong> (24/10/2026). Eso no quiere decir que no lo resuelvan; quiere decir que tienes que preguntarlo antes de pagar.</p>
+        <div class="note warn" role="note">
+          <svg class="i" aria-hidden="true"><use href="../assets/icons.svg#alert"/></svg>
+          <div><p><strong>Si usas el apaño de nuestra guía</strong> (las piezas REBU con un impuesto al 0&nbsp;%), el módulo verá ventas al 0&nbsp;%. Pregunta cómo las registra: si las manda como régimen general al 0&nbsp;% o como exentas, el registro no dice que son del REBU.</p></div>
+        </div>
+        <h3>Qué preguntar al proveedor antes de comprar</h3>
+        <ol>
+          <li>¿Registra las ventas del REBU con la clave de régimen 03?</li>
+          <li>¿Cómo trata una línea con impuesto al 0&nbsp;% que en realidad es una pieza del REBU?</li>
+          <li>En un pedido con piezas REBU y piezas nuevas, ¿registra cada línea con su régimen?</li>
+          <li>¿La factura sale sin IVA desglosado en la línea REBU y con la mención «Régimen especial de los bienes usados»?</li>
+          <li>¿Funciona con facturas simplificadas, sin NIF del comprador?</li>
+          <li>¿Tiene declaración responsable?</li>
+        </ol>
+        <aside class="nudge" data-nudge hidden aria-label="Avísame si sale">
+          <p><b>¿Y si tu tienda hiciera el REBU con Verifactu, sin apaños?</b><span>Estamos midiendo si interesa una herramienta para tu tienda online que separe las piezas REBU, haga sus facturas sin desglose y deje cada venta lista para Verifactu. Si te interesa, apúntate y te avisamos una sola vez si sale.</span></p>
+          <a class="btn btn-sm" data-nudge-link href="#" target="_blank" rel="noopener">Avísame si sale <svg class="i" aria-hidden="true"><use href="../assets/icons.svg#arrow-right"/></svg><span class="sr-only"> (se abre en otra pestaña)</span></a>
+        </aside>
+        <p>Lo que no cambia con Verifactu: la base del REBU se sigue calculando sobre el margen de cada venta. La <a href="../calculadora/">calculadora</a> te la da por trimestre, y aquí tienes el <a href="../factura-rebu/">modelo de factura REBU</a> y el <a href="../libro-registro-rebu/">libro registro</a>.</p>
+
+        <div class="note warn" role="note">
+          <svg class="i" aria-hidden="true"><use href="../assets/icons.svg#alert"/></svg>
+          <div><p><strong>Esta página explica la norma; no es asesoramiento fiscal.</strong> Qué programa usas y cómo registras cada venta lo decidís tú y tu asesor.</p></div>
+        </div>
+
+        <h2 id="preguntas">Preguntas frecuentes</h2>
+        <div class="faq">
+          <details>
+            <summary>¿Cuándo es obligatorio Verifactu?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <div class="a"><p>Según el BOE (Real Decreto 1007/2023, disposición final cuarta, en la redacción del Real Decreto-ley 15/2025), quien presenta el Impuesto sobre Sociedades tiene que tener adaptado su programa de facturación antes del 1 de enero de 2027, y el resto, autónomos incluidos, antes del 1 de julio de 2027.</p></div>
+          </details>
+          <details>
+            <summary>¿Se ha aplazado Verifactu a 2028?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <div class="a"><p>El Ministerio de Hacienda anunció el 5 de octubre de 2026 que prevé aplazarlo hasta octubre de 2028, para que coincida con la factura electrónica obligatoria de quienes facturan hasta 8 millones de euros al año. A 24 de octubre de 2026 no está publicado en el BOE: hasta entonces valen las fechas de 2027.</p></div>
+          </details>
+          <details>
+            <summary>¿Verifactu afecta a una tienda online hecha con PrestaShop?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <div class="a"><p>Sí, si la tienda expide facturas con su programa. El reglamento se aplica a los programas con los que se hacen facturas completas o simplificadas, a empresas o a consumidores, y PrestaShop genera facturas de los pedidos.</p></div>
+          </details>
+          <details>
+            <summary>¿PrestaShop trae Verifactu de serie?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <div class="a"><p>No. Hace falta un módulo que añada el registro de cada factura, el código QR y, en la modalidad VERI*FACTU, el envío a la Agencia Tributaria, o bien facturar con un programa aparte que ya lo cumpla.</p></div>
+          </details>
+          <details>
+            <summary>¿Qué clave lleva una venta del REBU en Verifactu?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <div class="a"><p>La clave de régimen 03: «Operaciones a las que se aplique el régimen especial de bienes usados, objetos de arte, antigüedades y objetos de colección» (lista L8A del diseño de registro de la Agencia Tributaria). Una venta del REBU no es una venta exenta ni una venta al 0&nbsp;% del régimen general.</p></div>
+          </details>
+          <details>
+            <summary>¿Qué multa hay por usar un programa de facturación que no cumple?<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+            <div class="a"><p>La Ley General Tributaria (artículo 201 bis) sanciona con 50.000 euros por cada ejercicio la tenencia de programas de facturación que no se ajusten a los requisitos, y con 150.000 euros a quien los fabrica o vende.</p></div>
+          </details>
+        </div>
+
+        <p class="muted">Fuentes: Real Decreto 1007/2023, disposición final cuarta (texto consolidado del BOE, modificado por el Real Decreto-ley 15/2025); Agencia Tributaria, nota informativa sobre la ampliación del plazo (13/10/2026) y preguntas frecuentes de VERI*FACTU (21/10/2026); Ministerio de Hacienda, nota informativa del 5 de octubre de 2026; Agencia Tributaria, diseño de registro de facturación VERI*FACTU v1.0, lista L8A; Ley 58/2003 General Tributaria, artículo 201 bis; fichas de PrestaShop Addons. Comprobado el 24 de octubre de 2026.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="modulo" aria-labelledby="modulo-t" hidden>
+    <div class="wrap">
+      <div class="waitlist">
+        <div>
+          <h2 id="modulo-t">¿Te ahorraría trabajo que tu tienda lo hiciera sola?</h2>
+          <p>Estamos midiendo si interesa una herramienta para tu tienda online que marque qué piezas van por el REBU, calcule el margen de cada venta y haga las facturas sin apaños. Dinos con qué vendes y la haremos para la plataforma que más se pida.</p>
+          <a class="btn" id="waitlist-link" href="#" rel="noopener">Avísame si sale <svg class="i" aria-hidden="true"><use href="../assets/icons.svg#arrow-right"/></svg></a>
+          <small>Solo es obligatorio el correo y con qué vendes: los usamos para avisarte una vez y los borramos si la herramienta no sale. Responsable: Rubén Blánquez. Para borrarlos antes, vuelve al formulario y elige «Borrar mis datos». El formulario es de Google Forms.</small>
+        </div>
+        <ul>
+          <li><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#check"/></svg>Cada pieza marcada como REBU o régimen general, con su precio de compra.</li>
+          <li><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#check"/></svg>Facturas REBU correctas, sin desglose ni columnas de «0&nbsp;%».</li>
+          <li><svg class="i" aria-hidden="true"><use href="../assets/icons.svg#check"/></svg>El libro registro y el informe del trimestre, sin exportar nada.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <p class="disclaimer">Herramienta de cálculo y documentación. No es asesoramiento fiscal: aplicar el régimen y revisar las cifras corresponde al comerciante y a su asesor.</p>
+      <p>Sin cookies ni analítica. Hecho por lanabes. Última revisión: 24 de octubre de 2026.</p>
+    </div>
+    <nav aria-label="Pie">
+      <a href="../regimen-bienes-usados/">Qué es el REBU</a>
+      <a href="../factura-rebu/">Factura REBU</a>
+      <a href="../iva-rebu-ejemplo/">Cálculo con ejemplos</a>
+      <a href="../libro-registro-rebu/">Libro registro</a>
+      <a href="./">Verifactu</a>
+      <a href="../#guia">Guía PrestaShop</a>
+      <a href="../calculadora/">Calculadora</a>
+      <a href="../fr/" hreflang="fr" lang="fr">Version française</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="../assets/config.js"></script>
+<script type="module" src="../assets/waitlist.js"></script>
+</body>
+</html>

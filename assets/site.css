@@ -695,6 +695,10 @@ table.data td { padding: 12px 14px; border-bottom: 1px solid var(--line); vertic
 table.data tr:last-child td { border-bottom: 0; }
 table.data .r { text-align: right; }
 table.data td:not(.prod), table.data .nowrap { white-space: nowrap; }
+table.data.compare td { vertical-align: top; }
+table.data.compare td.prod { min-width: 150px; }
+table.data.compare td.prod:last-child { min-width: 260px; }
+table.data.compare td.prod small { display: block; margin-top: 2px; color: var(--text-3); font-size: var(--fs-xs); }
 @media (max-width: 600px) { table.data .opt { display: none; } }
 table.data tfoot td { font-weight: 600; background: var(--surface); border-top: 1px solid var(--line-2); border-bottom: 0; }
 .legal-line { display: flex; gap: 10px; align-items: flex-start; margin-top: 20px; font-size: var(--fs-xs); color: var(--text-2); line-height: 1.55; }
