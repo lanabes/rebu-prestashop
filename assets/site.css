@@ -504,6 +504,7 @@ figure figcaption { margin-top: 10px; font-size: var(--fs-sm); color: var(--text
 }
 .note .i { margin-top: 1px; color: var(--accent); }
 .note.warn { background: var(--warn-bg); color: var(--warn-ink); }
+.calc-head .answer + .note { margin-top: 12px; max-width: 768px; }
 .note.warn .i { color: var(--warn-ink); }
 .note strong { font-weight: 600; }
 .note p + p { margin-top: 8px; }

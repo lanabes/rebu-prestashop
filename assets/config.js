@@ -5,9 +5,10 @@
 //   ninguna página: un botón que no apunta a nada no se publica.
 // - Si solo se rellena uno, las páginas de los dos idiomas usan ese.
 // - Solo valen enlaces que empiecen por https://
+// 06/12/2026: proyecto cerrado; enlaces vaciados para quitar la lista de espera de toda la web.
 window.REBU_CONFIG = {
   waitlistUrl: {
-    es: 'https://docs.google.com/forms/d/e/1FAIpQLSdbLLjKOhY_TP5YccBAUuVKGT6umtUwacN-IR0goIL2ftUAYQ/viewform',
-    fr: 'https://docs.google.com/forms/d/e/1FAIpQLSfF6aX1J9u-flQ4HsLnMnNoxzOi6b1QkcZaFJ7-4gtdFEcx8g/viewform',
+    es: '',
+    fr: '',
   },
 };
